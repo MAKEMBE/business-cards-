@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body{
+    margin: 30px;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+.avatar{
+    width: 150px;
+}
+.card{
+    width: 400px;
+    margin:auto;
+    padding: 20px;
+    display: flex;
+  justify-content: space-around;
+  text-align: center;
+
+background-color: #ddebf8;
+color: black;
+border-bottom: 10px solid #d8cefe;
+
+}
+.italic{
+    font-style: italic;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+
+}
+
